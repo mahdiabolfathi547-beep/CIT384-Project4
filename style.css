@@ -17,6 +17,17 @@
   border-radius: 0.4rem;
 }
 
+/*Include padding and border in each element's width*/
+*{box-sizing : border -box;}
+
+/* Image never grow wider than the box they sit in */
+img {max-width: 100%; height: auto;}
+
+
+/*The main wrapper shrinks on small screens but stops growing at 960px*/
+main {max-width: 960px; max-width: 960px;margin: 0 auto;}
+
+
 .pet-message {
   display: inline-block;
   padding: 8px 12px;
