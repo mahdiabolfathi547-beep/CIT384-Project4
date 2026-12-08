@@ -8,7 +8,7 @@ var pet_info = {
     const loadButton= document.querySelector("#load-data");
     const output= document.querySelector("#data-output");
 
-    loadButton.addEventListener("click", async =>{
+    loadButton.addEventListener("click", async async =>{
       output.textContent = "Loading...";
     try{
       const response = await fetch ("data.json");
