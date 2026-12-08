@@ -11,7 +11,7 @@ var pet_info = {
     loadButton.addEventListener("click", async =>{
       output.textContent = "Loading...";
     try{
-      const response=await fetch ("data.json");
+      const response = await fetch ("data.json");
      
       // fetch not treat an HTTP 404 as an exception
       if (!response.ok){
