@@ -17,7 +17,7 @@ var pet_info = {
      
       // fetch not treat an HTTP 404 as an exception
       if (!response.ok){
-        throw new Error ('Request Failed: ${response.status}');
+        throw new Error (`Request Failed: ${response.status}`);
       }
     
       const data = await response.json();
@@ -119,9 +119,8 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       $(".pet-image").attr("alt", pet_info.name + " has" + pet_info.happiness + " happiness out of 10");
     }
 
-
+    // The following displays funtionality of the pet message
     function showPetMessage(message) {
-      //hasnt been defined checkPetValues();
       updatePetInfoInHtml();
       $(".pet-message").text(message);
       $(".pet-image").fadeTo(150,0.45).fadeTo(300,1) 
