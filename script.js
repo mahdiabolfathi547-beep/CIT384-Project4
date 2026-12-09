@@ -120,7 +120,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
     }
 
 
-    function showPetMessage(Message) {
+    function showPetMessage(message) {
       //hasnt been defined checkPetValues();
       updatePetInfoInHtml();
       $(".pet-message").text(message);
