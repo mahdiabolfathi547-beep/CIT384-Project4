@@ -18,7 +18,7 @@
 }
 
 /*Include padding and border in each element's width*/
-*{box-sizing : border -box;}
+*{box-sizing : border-box;}
 
 /* Image never grow wider than the box they sit in */
 img {max-width: 100%; height: auto;}
