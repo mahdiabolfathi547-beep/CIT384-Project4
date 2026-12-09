@@ -7,7 +7,7 @@ var pet_info = {
     //conts out come 
     const loadButton= document.querySelector("#load-data");
     const output= document.querySelector("#data-output");
-
+   // displayed input and output for the data.json file
     if(loadButton && output) {
 
     loadButton.addEventListener("click", async async =>{
