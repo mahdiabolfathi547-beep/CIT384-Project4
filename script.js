@@ -8,6 +8,8 @@ var pet_info = {
     const loadButton= document.querySelector("#load-data");
     const output= document.querySelector("#data-output");
 
+    if(loadButton && output) {
+
     loadButton.addEventListener("click", async async =>{
       output.textContent = "Loading...";
     try{
@@ -17,7 +19,7 @@ var pet_info = {
       if (!response.ok){
         throw new Error ('Request Failed: ${response.status}');
       }
-
+    
       const data = await response.json();
       output.textContent = data.message;
     } catch (error) {
@@ -25,7 +27,9 @@ var pet_info = {
       output.textContent = "Sorry, the data could not be loaded.";
     }
     });
-
+    } else {
+      console.error ("Add the Load Data button and output paragraph to index.html.")
+    }
 
 $(function() { // Makes sure that your function is called once all the DOM elements of the page are ready to be used.
     // Add a variable "pet_info" equal to a object with the name (string), weight (number), and happiness (number) of your pet
