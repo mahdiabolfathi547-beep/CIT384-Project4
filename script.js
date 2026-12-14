@@ -5,12 +5,23 @@ var pet_info = {
     };
 
     //conts out come 
-    const loadButton= document.querySelector("#dev-message");
-    const output= document.querySelector("#dev-output");
+    const devButton= document.querySelector("#dev-message");
+    const output= document.querySelector("#data-output");
    // displayed input and output for the data.json file
-    if(loadButton && output) {
+    if(devButton && output) {
+      console.error("Could not find the show Dev Message button or output paragraph.");
+    }else{
+     devButton.addEventListener("click",showDevMessage);
+    }
 
-    loadButton.addEventListener("click", async async =>{
+    async function showDevMessage() {
+      output.textContent = "Loading...";
+      try{
+        output.textContent = "Laoding...";
+        const response = await fetch ("data.json");
+      }
+    }
+    devButton.addEventListener("click", async async =>{
       output.textContent = "Loading...";
     try{
       const response = await fetch ("data.json");
@@ -27,10 +38,10 @@ var pet_info = {
       output.textContent = "Sorry, the data could not be loaded.";
     }
     });
-    } else {
+  else {
       console.error ("Add the Load Data button and output paragraph to index.html.")
     }
-
+  
 $(function() { // Makes sure that your function is called once all the DOM elements of the page are ready to be used.
     // Add a variable "pet_info" equal to a object with the name (string), weight (number), and happiness (number) of your pet
     //pet information and starting value
@@ -76,7 +87,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
     function message(){
       console.log("Given treat");
     }
-    
+  
     function clickedExerciseButton() {
       // Decrease pet happiness
       // Decrease pet weight
