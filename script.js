@@ -5,8 +5,8 @@ var pet_info = {
     };
 
     //conts out come 
-    const loadButton= document.querySelector("#load-data");
-    const output= document.querySelector("#data-output");
+    const loadButton= document.querySelector("#dev-message");
+    const output= document.querySelector("#dev-output");
    // displayed input and output for the data.json file
     if(loadButton && output) {
 
