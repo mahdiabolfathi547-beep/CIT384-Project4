@@ -44,7 +44,7 @@ main {max-width: 960px; max-width: 960px;margin: 0 auto;}
   }
   
   h1 {
-    color: 1e2835; /* Add the missing # */
+    color: #1e2835; /* Add the missing # */
   }
 
   main {
